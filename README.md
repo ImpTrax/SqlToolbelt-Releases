@@ -174,7 +174,7 @@ ImpTrax SQL Toolbelt does not send your SQL, connection strings, or database con
 
 ## If something goes wrong
 
-**I cannot connect to SQL Server.** Run **Test** on **Database Connections**. Check the server and database names, login, and firewall. For a certificate error, see [If Mandatory encryption fails on a local server](#if-mandatory-encryption-fails-on-a-local-server).
+**ImpTrax SQL Toolbelt cannot connect to SQL Server.** Run **Test** on **Database Connections**. Check the server and database names, login, and firewall. For a certificate error, see [If Mandatory encryption fails on a local server](#if-mandatory-encryption-fails-on-a-local-server).
 
 **Deploy fails on one file.** Hover over the status icon to read the error. Check whether part of the script already ran, then correct the script and use **Deploy Selected** to retry only the affected files.
 
